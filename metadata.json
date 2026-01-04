@@ -1,0 +1,7 @@
+{
+  "name": "Applemar Company ERP - Angola",
+  "description": "A comprehensive business management system tailored for the Angolan market, featuring inventory, sales, customer management, and PDF reporting with offline capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
